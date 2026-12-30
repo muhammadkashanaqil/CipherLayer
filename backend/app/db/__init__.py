@@ -1,0 +1,1 @@
+"""Optional activity database (Supabase Postgres). The app works fully without it."""
